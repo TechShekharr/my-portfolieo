@@ -5,11 +5,10 @@ import {
   ArrowUpRight,
   Check,
   Copy,
-  Github,
-  Linkedin,
   Mail,
 } from 'lucide-react';
 import { SOCIAL_CONFIG, SOCIAL_LINKS } from '../data/social';
+import { SocialIcon } from './SocialIcon';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -85,17 +84,6 @@ export function Contact() {
     }
   };
 
-  const renderIcon = (id: 'github' | 'linkedin' | 'email') => {
-    switch (id) {
-      case 'github':
-        return <Github size={18} strokeWidth={1.6} />;
-      case 'linkedin':
-        return <Linkedin size={18} strokeWidth={1.6} />;
-      case 'email':
-        return <Mail size={18} strokeWidth={1.6} />;
-    }
-  };
-
   return (
     <section
       id="contact"
@@ -152,7 +140,7 @@ export function Contact() {
                 >
                   <div className="flex items-center gap-4">
                     <span className="text-[var(--text-secondary)] transition-colors group-hover:text-[var(--accent)]">
-                      {renderIcon(item.id)}
+                      <SocialIcon id={item.id} size={18} />
                     </span>
                     <div>
                       <p className="font-display text-base font-medium text-[var(--text-primary)]">

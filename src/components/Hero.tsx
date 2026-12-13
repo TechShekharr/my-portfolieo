@@ -4,9 +4,6 @@ import {
   ArrowDownRight,
   ArrowUpRight,
   Download,
-  Github,
-  Linkedin,
-  Mail,
 } from 'lucide-react';
 import {
   PERSONAL_INFO,
@@ -14,6 +11,7 @@ import {
   resolvePublicAsset,
 } from '../data/social';
 import { Scene3D, type ThemeMode } from './Scene3D';
+import { SocialIcon } from './SocialIcon';
 
 interface HeroProps {
   theme: ThemeMode;
@@ -81,17 +79,6 @@ export function Hero({ theme }: HeroProps) {
     setResumeStatus(
       'Resume file not added yet — place your PDF at public/resume.pdf to enable download.'
     );
-  };
-
-  const renderSocialIcon = (id: 'github' | 'linkedin' | 'email') => {
-    switch (id) {
-      case 'github':
-        return <Github size={15} strokeWidth={1.6} />;
-      case 'linkedin':
-        return <Linkedin size={15} strokeWidth={1.6} />;
-      case 'email':
-        return <Mail size={15} strokeWidth={1.6} />;
-    }
   };
 
   return (
@@ -194,7 +181,7 @@ export function Hero({ theme }: HeroProps) {
                     rel={item.id === 'email' ? undefined : 'noopener noreferrer'}
                     className="editorial-underline inline-flex items-center gap-2 py-0.5 font-mono text-xs tracking-[0.06em] text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
                   >
-                    {renderSocialIcon(item.id)}
+                    <SocialIcon id={item.id} size={15} />
                     <span>{item.label}</span>
                   </a>
                 ))}

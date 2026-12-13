@@ -1,5 +1,7 @@
+export type SocialPlatform = 'github' | 'linkedin' | 'instagram' | 'email';
+
 export interface SocialLinkItem {
-  id: 'github' | 'linkedin' | 'email';
+  id: SocialPlatform;
   label: string;
   href: string;
   handle: string;
@@ -36,7 +38,9 @@ export const PERSONAL_INFO = {
 export const SOCIAL_CONFIG = {
   githubUsername: 'TechShekharr',
   githubUrl: 'https://github.com/TechShekharr',
-  linkedinUrl: 'https://www.linkedin.com/in/your-linkedin-profile',
+  linkedinUrl: 'https://www.linkedin.com/in/sunnyshekharq61',
+  instagramUsername: 'its_vatsa_09',
+  instagramUrl: 'https://www.instagram.com/its_vatsa_09/',
   email: 'sunnyshekhar@example.com',
 } as const;
 
@@ -54,15 +58,22 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
     id: 'linkedin',
     label: 'LinkedIn',
     href: SOCIAL_CONFIG.linkedinUrl,
-    handle: 'Connect on LinkedIn',
+    handle: '/in/sunnyshekharq61',
     isPlaceholder: SOCIAL_CONFIG.linkedinUrl.includes('your-linkedin-profile'),
+  },
+  {
+    id: 'instagram',
+    label: 'Instagram',
+    href: SOCIAL_CONFIG.instagramUrl,
+    handle: `@${SOCIAL_CONFIG.instagramUsername}`,
+    isPlaceholder: false,
   },
   {
     id: 'email',
     label: 'Email',
     href: `mailto:${SOCIAL_CONFIG.email}`,
     handle: SOCIAL_CONFIG.email,
-    isPlaceholder: SOCIAL_CONFIG.email.endsWith('@example.com'),
+    isPlaceholder: SOCIAL_CONFIG.email.endsWith(''),
   },
 ];
 
