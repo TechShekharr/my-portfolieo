@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunny Shekhar — Redirecting</title>
+    <script>
+      // Redirect unknown subpaths on GitHub Pages back to the portfolio root
+      (function () {
+        var pathSegments = window.location.pathname.split('/').filter(Boolean);
+        var isProjectPage =
+          window.location.hostname.endsWith('.github.io') && pathSegments.length > 0;
+        var basePath = isProjectPage ? '/' + pathSegments[0] + '/' : '/';
+        window.location.replace(basePath + window.location.hash);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
