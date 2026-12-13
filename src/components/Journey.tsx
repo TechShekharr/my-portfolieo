@@ -16,15 +16,14 @@ export function Journey() {
 
     const ctx = gsap.context(() => {
       gsap.from('.journey-item', {
-        y: 22,
-        opacity: 0,
-        duration: 0.7,
-        stagger: 0.09,
+        y: 18,
+        duration: 0.6,
+        stagger: 0.07,
         ease: 'power3.out',
-        clearProps: 'transform,opacity',
+        clearProps: 'transform',
         scrollTrigger: {
           trigger: sectionRef.current,
-          start: 'top 88%',
+          start: 'top 90%',
           once: true,
         },
       });

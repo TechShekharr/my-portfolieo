@@ -35,15 +35,14 @@ export function Contact() {
 
     const ctx = gsap.context(() => {
       gsap.from('.contact-reveal', {
-        y: 26,
-        opacity: 0,
-        duration: 0.75,
-        stagger: 0.08,
+        y: 18,
+        duration: 0.6,
+        stagger: 0.07,
         ease: 'power3.out',
-        clearProps: 'transform,opacity',
+        clearProps: 'transform',
         scrollTrigger: {
           trigger: sectionRef.current,
-          start: 'top 92%',
+          start: 'top 94%',
           once: true,
         },
       });

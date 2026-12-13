@@ -16,15 +16,14 @@ export function About() {
 
     const ctx = gsap.context(() => {
       gsap.from('.about-reveal', {
-        y: 28,
-        opacity: 0,
-        duration: 0.75,
-        stagger: 0.1,
+        y: 20,
+        duration: 0.65,
+        stagger: 0.07,
         ease: 'power3.out',
-        clearProps: 'transform,opacity',
+        clearProps: 'transform',
         scrollTrigger: {
           trigger: sectionRef.current,
-          start: 'top 88%',
+          start: 'top 90%',
           once: true,
         },
       });

@@ -34,21 +34,19 @@ export function Hero({ theme }: HeroProps) {
 
     const ctx = gsap.context(() => {
       gsap.from('.hero-reveal', {
-        y: 26,
-        opacity: 0,
-        duration: 0.85,
-        stagger: 0.08,
+        y: 16,
+        duration: 0.6,
+        stagger: 0.06,
         ease: 'power3.out',
-        clearProps: 'transform,opacity',
+        clearProps: 'transform',
       });
 
       gsap.from(portraitWrapRef.current, {
-        y: 24,
-        opacity: 0,
-        duration: 1,
-        delay: 0.18,
+        y: 18,
+        duration: 0.7,
+        delay: 0.1,
         ease: 'power3.out',
-        clearProps: 'transform,opacity',
+        clearProps: 'transform',
       });
     }, sectionRef);
 
@@ -241,7 +239,7 @@ export function Hero({ theme }: HeroProps) {
                         Place your real photograph at
                         <br />
                         <code className="text-[var(--text-primary)]">
-                          public/images/profile.jpg
+                          public/images/
                         </code>
                       </p>
                     </div>

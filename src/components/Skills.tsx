@@ -17,15 +17,14 @@ export function Skills() {
 
     const ctx = gsap.context(() => {
       gsap.from('.skills-reveal', {
-        y: 24,
-        opacity: 0,
-        duration: 0.7,
-        stagger: 0.08,
+        y: 18,
+        duration: 0.6,
+        stagger: 0.06,
         ease: 'power3.out',
-        clearProps: 'transform,opacity',
+        clearProps: 'transform',
         scrollTrigger: {
           trigger: sectionRef.current,
-          start: 'top 88%',
+          start: 'top 90%',
           once: true,
         },
       });

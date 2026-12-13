@@ -59,15 +59,14 @@ export function Projects() {
 
     const ctx = gsap.context(() => {
       gsap.from('.project-card', {
-        y: 30,
-        opacity: 0,
-        duration: 0.75,
-        stagger: 0.1,
+        y: 22,
+        duration: 0.65,
+        stagger: 0.08,
         ease: 'power3.out',
-        clearProps: 'transform,opacity',
+        clearProps: 'transform',
         scrollTrigger: {
           trigger: sectionRef.current,
-          start: 'top 88%',
+          start: 'top 90%',
           once: true,
         },
       });

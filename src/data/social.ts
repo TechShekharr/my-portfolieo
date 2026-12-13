@@ -41,7 +41,7 @@ export const SOCIAL_CONFIG = {
   linkedinUrl: 'https://www.linkedin.com/in/sunnyshekharq61',
   instagramUsername: 'its_vatsa_09',
   instagramUrl: 'https://www.instagram.com/its_vatsa_09/',
-  email: 'sunnyshekhar@example.com',
+  email: 'techshkhr@gmail.com',
 } as const;
 
 export const SOCIAL_LINKS: SocialLinkItem[] = [
@@ -73,7 +73,7 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
     label: 'Email',
     href: `mailto:${SOCIAL_CONFIG.email}`,
     handle: SOCIAL_CONFIG.email,
-    isPlaceholder: SOCIAL_CONFIG.email.endsWith(''),
+    isPlaceholder: SOCIAL_CONFIG.email.endsWith('@example.com'),
   },
 ];
 
